@@ -1,0 +1,8 @@
+{
+  "name": "AutoFix AI",
+  "description": "An intelligent automotive diagnostic assistant that uses multi-modal AI to analyze audio, video, and images to identify car issues and provide repair guides.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
